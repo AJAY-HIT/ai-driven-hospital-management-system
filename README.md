@@ -20,3 +20,7 @@ A separate random forest per department estimates typical daily visits from the 
 The dashboard includes appointment counts, open capacity, utilization and a seven-day forecast. There is no patient diagnosis, treatment advice or real-world demand validation. This local prototype has no sign-in or production access controls. Never use real patient data. The generated clinic.sqlite file stays on your device.
 
 Run `python -m unittest -v` to test scheduling constraints, cancellation and forecasting. The JavaScript interface has no build step.
+
+## Community and license
+
+[How to contribute](CONTRIBUTING.md) · [Report a security concern](SECURITY.md) · [MIT license](LICENSE)
