@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dayward · Appointment planner</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><nav><strong>✚ &nbsp; Dayward</strong><span>Simulation · Fictional records only</span><a href="/docs">API docs ↗</a></nav></header>
+<main><small>Outpatient services</small><h1>Appointment planner</h1>
+<p>Review the day’s schedule and compare bookings with typical demand.</p>
+<section><form id="booking">
+<label>Date<input type="date" name="day" required></label>
+<label>Department<select name="team"></select></label>
+<label>Demo patient<select name="patient"></select></label>
+<label>Time<select name="slot"></select></label>
+<button class="primary">Book visit</button></form><p id="message" role="status"></p></section>
+<div class="stats" id="stats"></div>
+<div class="grid"><section><h2>Demand outlook</h2><div id="bars"></div><p class="note" id="metric"></p></section>
+<section><h2>Daily schedule</h2><div class="scroll"><table><thead><tr><th>Time</th><th>Demo ID</th><th>Department</th><th>Action</th></tr></thead>
+<tbody id="visits"></tbody></table></div><p id="empty" class="note">No visits booked. Choose a slot above to get started.</p></section></div>
+<footer>This scheduling sandbox uses synthetic weekday demand. It provides no clinical guidance. Use only local demo data.</footer>
+</main></body></html>
